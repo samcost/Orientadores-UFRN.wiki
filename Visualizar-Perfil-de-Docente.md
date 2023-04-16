@@ -11,3 +11,6 @@
 1. O discente seleciona um docente listado na tela.
 2. O aplicativo exibe a tela com o perfil completo do docente (nome, foto, projetos de pesquisa, projetos de extensão, orientações anteriores).
 
+**Pós-condições:**
+
+A tela do perfil do docente foi exibida com todas as informações do perfil do docente que estão cadastradas no sistema acadêmico da UFRN.
