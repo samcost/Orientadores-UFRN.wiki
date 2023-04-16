@@ -13,5 +13,6 @@ Sumário: O discente encontrou um docente específico, e deseja salvar o perfil 
 3. Ao selecionar a aba Docentes Favoritos todos os docentes que já foram salvos pelo discente são listados.
 
 **Fluxo Alternativo (3): Retirar o docente da lista de Docentes Favoritos**
+
 Ao clicar novamente na opção Salvar o docente é excluído da lista de Docentes Favoritos, e não aparecerá mais na aba Docentes Favoritos, a menos que o fluxo principal seja executado novamente para o docente.
 
