@@ -16,4 +16,8 @@
 
 a. Se o discente digitar um valor no campo de busca e não selecionar um filtro para definir o tipo da busca (RN01), o aplicativo irá retornar uma mensagem informando que ele deve selecionar um filtro para realizar a busca, e o caso de uso retorna ao passo 3 do fluxo principal.
 
+**Pós-condições:**
+
+Foram retornados na tela os resultados encontrados com base na busca realizada pelo discente.
+
 **Regras de Negócio:** RN01
