@@ -4,6 +4,8 @@
 
 **Ator Primário:** Discente
 
+Atores Secundários: API de Sistemas da UFRN
+
 **Precondições:** O discente buscou um docente através do caso de uso Buscar Docentes (CSU01), ou salvou o perfil de um docente através do caso de uso docentes favoritos (CSU03).
 
 **Fluxo Principal:**
