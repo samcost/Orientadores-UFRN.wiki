@@ -4,6 +4,8 @@
 
 **Ator Primário:** Discente
 
+**Atores Secundários:** API de sistemas da UFRN
+
 **Fluxo Principal:**
 1. O discente inicia o aplicativo.
 2. O aplicativo exibe a tela com um campo para busca e as opções de filtros que o usuário pode selecionar.
